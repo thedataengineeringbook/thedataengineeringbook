@@ -25,6 +25,13 @@ repos:
     hooks:
       - id: markdownlint
         args: ["--ignore", "node_modules", "--ignore", "src", "--fix", "--disable", "MD013"]
+        exclude: '^\.github/pull_request_template\.md$'
+      # Guidance in the pull request template is HTML comments. MD033 flags those.
+      - id: markdownlint
+        alias: markdownlint-pr-template
+        name: markdownlint pull request template
+        args: ["--fix", "--disable", "MD013", "MD033", "--"]
+        files: '^\.github/pull_request_template\.md$'
   - repo: https://github.com/asottile/blacken-docs
     rev: 1.21.0
     hooks:
