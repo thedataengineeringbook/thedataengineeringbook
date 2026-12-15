@@ -10,7 +10,7 @@
 1. สั่ง Push เข้าไปที่ Branch (`git push origin feature/fooBar`)
 1. เปิด Pull Request
 
-ตอนเปิด Pull Request ให้กรอกตามเทมเพลตใน [`.github/pull_request_template.md`](.github/pull_request_template.md) ได้เลยครับ
+กรอกเทมเพลต (Template) จาก [.github/pull_request_template.md](.github/pull_request_template.md)
 
 ## ขั้นตอนการตรวจไฟล์ก่อนจะ commit (pre-commit)
 
