@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkfringe_division)?globalThis.webpackChunkfringe_division:globalThis.webpackChunkfringe_division=[]).push([[4678],{4678(i,e,r){r.d(e,{createPieServices:()=>s.f});var s=r(8701);r(184)}}]);

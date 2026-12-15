@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkfringe_division)?globalThis.webpackChunkfringe_division:globalThis.webpackChunkfringe_division=[]).push([[2194],{2194(i,e,r){r.d(e,{createTreemapServices:()=>a.d});var a=r(1048);r(184)}}]);

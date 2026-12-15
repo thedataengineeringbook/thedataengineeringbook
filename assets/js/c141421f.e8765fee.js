@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkfringe_division)?globalThis.webpackChunkfringe_division:globalThis.webpackChunkfringe_division=[]).push([[957],{936(i){i.exports=JSON.parse('{"name":"docusaurus-theme-search-algolia","id":"default"}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkfringe_division)?globalThis.webpackChunkfringe_division:globalThis.webpackChunkfringe_division=[]).push([[6883],{6883(i,e,r){r.d(e,{createInfoServices:()=>s.v});var s=r(6744);r(184)}}]);

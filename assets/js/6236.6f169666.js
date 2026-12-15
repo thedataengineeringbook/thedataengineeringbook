@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkfringe_division)?globalThis.webpackChunkfringe_division:globalThis.webpackChunkfringe_division=[]).push([[6236],{6236(i,e,n){n.d(e,{createCynefinServices:()=>r.t});var r=n(9760);n(184)}}]);
