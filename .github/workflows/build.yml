@@ -6,32 +6,41 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       ################################
       # Setup node
       ################################
       - name: Setup node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: "yarn"
       - name: Install requirements
-        run: yarn install
+        run: yarn install --frozen-lockfile
 
       ################################
       # Build & deploy
       ################################
-      - run: |
-          npm run build
+      - name: Build site
+        run: |
+          yarn build
           echo "www.thedataengineeringbook.online" > build/CNAME
 
       - name: Deploy site
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          build-dir: build
-          deploy-branch: gh-pages
-        uses: NickSchimek/deploy_jamstack_action@main
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build
+          publish_branch: gh-pages
+          cname: www.thedataengineeringbook.online
+          # The previous action created a fresh git repo and force-pushed it.
+          # Keep publishing a single orphan commit so gh-pages stays the built site.
+          force_orphan: true
