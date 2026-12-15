@@ -1,6 +1,6 @@
 # Contributing to Data Engineering Book
 
-สามารถสร้าง [Issue](https://github.com/zkan/data-engineering-book/issues) หรือเปิด [Pull Request (PR)](https://github.com/zkan/data-engineering-book/pulls) ตามขั้นตอนด้านล่างนี้ได้เลย
+สามารถสร้าง [Issue](https://github.com/thedataengineeringbook/thedataengineeringbook/issues) หรือเปิด [Pull Request (PR)](https://github.com/thedataengineeringbook/thedataengineeringbook/pulls) ตามขั้นตอนด้านล่างนี้ได้เลย
 
 ## ขั้นตอนการเปิด Pull Request (PR)
 
@@ -12,7 +12,7 @@
 
 ## ขั้นตอนการตรวจไฟล์ก่อนจะ commit (pre-commit)
 
-1. Install [pre-commit]('https://pre-commit.com/)
+1. Install [pre-commit](https://pre-commit.com/)
 1. Run `pre-commit install` on this Repo
 1. Run `pre-commit run --all-files`
 
